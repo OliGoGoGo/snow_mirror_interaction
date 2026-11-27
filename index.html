@@ -38,15 +38,15 @@
       <section class="left">
         <div class="intro"><div><div class="eyebrow">A GESTURE-DRIVEN WINDOW</div><h1>擦开雪，看看此刻。</h1><p>举起食指，在雪面上移动。指尖经过的地方会被擦开，露出实时摄像头画面。</p></div><div class="live" id="live"><i class="dot"></i><span id="liveText">CAMERA STANDBY</span></div></div>
         <div class="stage" id="stage">
-          <div class="fallback" id="fallback"><div class="mountain"></div><div class="fallback-copy"><strong>雪落在镜头上</strong><span>START CAMERA TO REVEAL</span></div></div>
+          <div class="fallback" id="fallback"><div class="fallback-copy"><strong>雪落在镜头上</strong><span>START CAMERA TO REVEAL</span></div></div>
           <video id="camera" playsinline muted></video>
           <canvas id="snow"></canvas><canvas id="grain"></canvas>
           <div class="stage-top"><div class="pill">SNOW / WIPE <span id="gestureStatus">● READY</span></div><div class="pill" id="percent">SNOW COVER &nbsp;100%</div></div>
           <div class="brand-float"><strong>擦开雪，看看此刻。</strong><span>A WINDOW INTO YOUR WINTER</span></div>
           <div class="brush-rail" id="brushRail"><span class="brush-rail-label">雪刷粗细</span><span class="value" id="brushValue">22</span><input class="brush-range" id="brush" type="range" min="8" max="60" value="22" aria-label="雪刷粗细"><span class="brush-rail-hint">食指上下调节</span></div>
           <div class="tools"><button class="tool-btn" id="reset" type="button">重新覆雪</button><button class="tool-btn" id="fullscreen" type="button">⛶ 全屏</button></div>
-          <div class="hint" id="hint">点亮摄像头后，伸出食指开始擦雪</div>
-          <div class="start-card" id="startCard"><div class="start-inner"><div class="eyebrow">A GESTURE-DRIVEN WINDOW</div><h1>雪落在镜头上</h1><p>开启摄像头，举起食指在雪面轻轻划过。雪会留在屏幕上，指尖经过的地方，露出此刻的真实画面。</p><button class="primary" id="start">开启摄像头</button><div class="privacy">摄像头画面仅在此浏览器中处理</div></div></div>
+          <div class="hint" id="hint">开启摄像头后，沿心形轨迹移动食指</div>
+          <div class="start-card" id="startCard"><div class="start-inner"><div class="eyebrow">A GESTURE-DRIVEN WINDOW</div><h1>雪落在镜头上</h1><p>开启摄像头后，实时画面会铺在雪层下面。举起食指沿心形轨迹移动，擦开的地方就会显露影像。</p><button class="primary" id="start">开启摄像头</button><div class="privacy">允许摄像头后，画面仅在此浏览器中处理</div></div></div>
         </div>
       </section>
     </main>
