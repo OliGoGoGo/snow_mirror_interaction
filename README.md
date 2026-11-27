@@ -1,12 +1,12 @@
 # Snow Mirror Interaction
 
-A single-page browser prototype: raise one index finger and move it to wipe away a snow layer and reveal the live camera. Mouse and touch dragging are available as fallbacks.
+A full-screen, single-page browser experience: raise one index finger and move it to wipe away a layered, wind-shaped snow surface and reveal the live camera. Mouse and touch dragging are available as fallbacks. Use the on-screen full-screen control or press `F` for an immersive view; press `R` to cover the canvas with fresh snow.
 
 ## Stack
 
 - HTML + JavaScript, no framework or build step.
 - MediaPipe Hand Landmarker (`@mediapipe/tasks-vision` 1.2.3), with GPU and CPU fallback.
-- Canvas 2D for the snow layer and erase mask.
+- Canvas 2D for powder grains, wind-packed drifts, subtle crystalline highlights, and a feathered erase edge.
 - GitHub for source control; Vercel for static hosting.
 
 ## Run locally
