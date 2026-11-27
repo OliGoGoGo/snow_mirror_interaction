@@ -1,6 +1,6 @@
 # Snow Mirror Interaction
 
-A full-screen, single-page browser experience: raise one index finger and move it to wipe away a layered, wind-shaped snow surface and reveal the live camera. Mouse and touch dragging are available as fallbacks. Use the on-screen full-screen control or press `F` for an immersive view; press `R` to cover the canvas with fresh snow.
+A full-screen, single-page browser experience: raise one index finger and move it to wipe away a layered, wind-shaped snow surface and reveal the live camera. Move the fingertip up or down beside the right-hand brush rail to change brush size. Mouse and touch dragging are available as fallbacks. Use the on-screen full-screen control or press `F` for an immersive view; press `R` to cover the canvas with fresh snow.
 
 ## Stack
 
